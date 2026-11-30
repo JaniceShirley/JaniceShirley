@@ -47,7 +47,7 @@ Currently Learning
 |---|---|---|
 |  **AI Research CoPilot** | RAG-based research assistant with multi-PDF Q&A, semantic search, paper comparison, and source attribution. | `Python` `FastAPI` `FAISS` `LLMs` `RAG` |
 |  **Context-Aware Sign Language Communication Device** | Real-time sign language recognition using spatio-temporal learning, MediaPipe landmarks, and speech generation. | `PyTorch` `MediaPipe` `OpenCV` `LSTM` |
-|  **ParkEase – Smart Parking System** | Smart parking system with license plate recognition, OCR-based vehicle identification, and dynamic pricing prediction. | `YOLOv12` `Tesseract OCR` `XGBoost` `OpenCV` |
+|  **ParkEase – Smart Parking System** | Intelligent parking system featuring real-time occupancy management, OpenWeatherMap integration, and XGBoost-based dynamic pricing tracked with MLflow. | `YOLOv12` `Python` `Flask` `XGBoost` `Docker` `Jenkins` `MLflow` `SQLite`|
 | **AI DSA Interview Coach** | Full-stack platform for structured DSA interview preparation featuring 30 curated problems, progressive hints, alternative solution approaches, isolated code execution, JWT authentication, submission tracking, progress analytics, AI coaching, and interview modules. | `React` `TypeScript` `Django REST Framework` `PostgreSQL` `JWT` `Monaco Editor` `AI/LLMs` |
 
 # Core Skills & Technologies
